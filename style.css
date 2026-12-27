@@ -208,3 +208,4 @@ blockquote{font-size:clamp(2.2rem,5vw,4rem);line-height:1.05;font-style:italic;f
   width:100%;border-radius:18px;box-shadow:0 24px 50px rgba(22,22,20,.14);
 }
 .craft-figure figcaption{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+.brand-logo-photo{width:42px;height:42px;object-fit:cover;border-radius:10px;box-shadow:0 3px 10px rgba(22,22,20,.18)}
