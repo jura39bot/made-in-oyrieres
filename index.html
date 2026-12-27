@@ -9,7 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<script>try{var t=localStorage.getItem('mio_theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -23,6 +24,7 @@
     <a href="#savoir-faire">Savoir-faire</a>
     <a href="#contact">Contact</a>
   </nav>
+  <button class="theme-btn" id="theme-toggle" aria-label="Thème clair / sombre" title="Thème clair / sombre">◐</button>
   <button class="cart-btn" id="cart-open" aria-label="Ouvrir le panier">
     Panier <span class="cart-count" id="cart-count">0</span>
   </button>
@@ -144,6 +146,6 @@
   </div>
 </div>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

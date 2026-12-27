@@ -194,6 +194,21 @@
     }
   });
 
+  /* ---------- Thème clair / sombre ---------- */
+  const themeBtn = document.getElementById('theme-toggle');
+  function syncThemeIcon() {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    themeBtn.textContent = dark ? '☀' : '☾';
+    themeBtn.title = dark ? 'Passer en thème clair' : 'Passer en thème sombre';
+  }
+  syncThemeIcon();
+  themeBtn.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem('mio_theme', next);
+    syncThemeIcon();
+  });
+
   $('year').textContent = new Date().getFullYear();
   renderCart();
 })();
