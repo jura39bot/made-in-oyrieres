@@ -1,6 +1,6 @@
 (() => {
   const API = location.hostname.endsWith('github.io') ? 'https://che-mini-pc.tailca7b67.ts.net' : '';
-  const PRODUCTS = [
+  const DEFAULT_PRODUCTS = [
     { id: 'cabas', name: 'Le Cabas', tag: 'Cuir caramel', price: 189, img: 'cabas.svg',
       desc: "Grande forme souple, deux anses, pochette intérieure zippée. Le sac du quotidien, du marché au bureau." },
     { id: 'seau', name: 'Le Seau', tag: 'Cognac', price: 215, img: 'seau.svg',
@@ -14,6 +14,8 @@
     { id: 'tote', name: 'Le Tote Atelier', tag: 'Tabac', price: 179, img: 'tote.svg',
       desc: "Le format atelier : fond large, deux anses longues, coutures renforcées. Il prend la journée entière." },
   ];
+
+  let PRODUCTS = DEFAULT_PRODUCTS;
 
   const $ = (id) => document.getElementById(id);
   const euro = (n) => new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR' }).format(n);
@@ -33,6 +35,8 @@
 
   /* ---------- Catalogue ---------- */
   const grid = $('products');
+  function renderProducts() {
+  grid.innerHTML = '';
   for (const p of PRODUCTS) {
     const card = document.createElement('article');
     card.className = 'product';
@@ -51,6 +55,15 @@
       </div>`;
     grid.appendChild(card);
   }
+  }
+  renderProducts();
+  fetch(`${API}/api/shop/products`).then(r => r.json()).then(d => {
+    if (d.products && d.products.length) {
+      PRODUCTS = d.products.map(p => ({id: 'p' + p.id, name: p.name, tag: p.tag || '', desc: p.description || '', price: Number(p.price), img: p.img || 'cabas.svg'}));
+      renderProducts();
+      renderCart();
+    }
+  }).catch(() => {});
   grid.addEventListener('click', (ev) => {
     const b = ev.target.closest('.add-btn');
     if (!b) return;
