@@ -1,18 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <circle cx="120" cy="120" r="117" fill="#111111"/>
+  <circle cx="120" cy="120" r="99" fill="#ffffff"/>
+  <circle cx="120" cy="120" r="94" fill="none" stroke="#111111" stroke-width="3.6"/>
+  <circle cx="120" cy="120" r="58" fill="none" stroke="#111111" stroke-width="3.6"/>
+
   <defs>
-    <path id="ring" d="M120,120 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/>
-    <path id="ringIn" d="M120,120 m-70,0 a70,70 0 1,0 140,0 a70,70 0 1,0 -140,0"/>
+    <path id="arcTop" d="M 44,120 A 76,76 0 0 1 196,120"/>
+    <path id="arcBottom" d="M 33,120 A 87,87 0 0 0 207,120"/>
   </defs>
-  <circle cx="120" cy="120" r="112" fill="none" stroke="#1c1a17" stroke-width="2"/>
-  <circle cx="120" cy="120" r="104" fill="none" stroke="#1c1a17" stroke-width="1"/>
-  <text font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="4" fill="#1c1a17">
-    <textPath href="#ring" startOffset="2%">MADE IN OYRIÈRES · FAIT MAIN · </textPath>
+
+  <text font-family="Inter, Arial, Helvetica, sans-serif" font-weight="800" font-size="25"
+        letter-spacing="3" fill="#111111" text-anchor="middle">
+    <textPath href="#arcTop" startOffset="50%">MADE IN</textPath>
   </text>
-  <g fill="none" stroke="#1c1a17" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M72 146 L100 104 L114 122 L132 92 L168 146"/>
-    <path d="M148 146 L148 118"/>
-    <path d="M138 128 L158 128"/>
-  </g>
-  <path d="M120 158 C120 168 120 172 120 176" stroke="#1c1a17" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <circle cx="120" cy="178" r="3.2" fill="#1c1a17"/>
+
+  <text font-family="Inter, Arial, Helvetica, sans-serif" font-weight="800" font-size="20"
+        letter-spacing="2.2" fill="#111111" text-anchor="middle">
+    <textPath href="#arcBottom" startOffset="50%">OYRIÈRES</textPath>
+  </text>
+
+  <text x="120" y="143" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif"
+        font-weight="800" font-size="11.5" letter-spacing="2.8" fill="#111111">FRANCE</text>
 </svg>
