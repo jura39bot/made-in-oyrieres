@@ -233,3 +233,21 @@ blockquote{font-size:clamp(2.2rem,5vw,4rem);line-height:1.05;font-style:italic;f
 .theme-btn:hover{border-color:var(--ink)}
 @media (max-width:900px){.theme-btn{margin-left:0}}
 [data-theme="dark"] .product-tag{color:#161614;background:rgba(250,248,243,.92);border-color:transparent}
+
+/* ---------- Logo C Jède Styl' en filigrane de fond ---------- */
+body{position:relative}
+body::before{
+  content:"";position:fixed;left:-6vmin;bottom:-10vmin;width:min(78vmin,760px);height:min(78vmin,760px);
+  background:url(cjede-mark.jpg) center/cover no-repeat;filter:grayscale(1);
+  opacity:.055;border-radius:50%;pointer-events:none;z-index:0;
+}
+header,main,footer{position:relative;z-index:1}
+.hero{position:relative}
+.hero::before{
+  content:"";position:absolute;left:-4%;top:50%;transform:translateY(-50%);
+  width:min(52vw,620px);height:min(52vw,620px);
+  background:url(cjede-mark.jpg) center/cover no-repeat;filter:grayscale(1);
+  opacity:.06;border-radius:50%;pointer-events:none;
+}
+.hero-text,.hero-visual{position:relative;z-index:1}
+[data-theme="dark"] body::before,[data-theme="dark"] .hero::before{filter:grayscale(1) invert(1);opacity:.07}
