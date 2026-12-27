@@ -239,7 +239,7 @@ body{position:relative}
 body::before{
   content:"";position:fixed;left:-6vmin;bottom:-10vmin;width:min(78vmin,760px);height:min(78vmin,760px);
   background:url(cjede-mark.jpg) center/cover no-repeat;filter:grayscale(1);
-  opacity:.055;border-radius:50%;pointer-events:none;z-index:0;
+  opacity:.14;border-radius:50%;pointer-events:none;z-index:0;
 }
 header,main,footer{position:relative;z-index:1}
 .hero{position:relative}
@@ -247,7 +247,7 @@ header,main,footer{position:relative;z-index:1}
   content:"";position:absolute;left:-4%;top:50%;transform:translateY(-50%);
   width:min(52vw,620px);height:min(52vw,620px);
   background:url(cjede-mark.jpg) center/cover no-repeat;filter:grayscale(1);
-  opacity:.06;border-radius:50%;pointer-events:none;
+  opacity:.10;border-radius:50%;pointer-events:none;
 }
 .hero-text,.hero-visual{position:relative;z-index:1}
-[data-theme="dark"] body::before,[data-theme="dark"] .hero::before{filter:grayscale(1) invert(1);opacity:.07}
+[data-theme="dark"] body::before,[data-theme="dark"] .hero::before{filter:grayscale(1) invert(1);opacity:.16}
